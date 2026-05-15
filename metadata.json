@@ -1,0 +1,6 @@
+{
+  "name": "Country Info Explorer",
+  "description": "A simple React web app to search and display country information using the REST Countries API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
